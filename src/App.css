@@ -1,0 +1,172 @@
+/*     Problem 1
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.card {
+  background: #ffffff;
+  width: 320px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-bottom: 12px;
+  color: black;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+} */
+
+
+                         /* Problem 2 */
+/* 
+                    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 40px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 300px;
+}
+
+button {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  background: #111827;
+  color: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.repo {
+  background: #111827;
+  color: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+}      */
+
+                              /* PROBLEM 3 */
+
+/* problem-3 */
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2,th,strong{
+  color:black;
+}
+
+.container2 {
+  width: 400px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  color: black;
+}
+
+th {
+  background: #f2f2f2;
+}
+
+.add-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.total {
+  background: #e5e7eb;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+}
